@@ -1,0 +1,32 @@
+{
+  "name": "Thư viện học tập HCM-UTE",
+  "short_name": "HCM-UTE",
+  "description": "Thư viện tài liệu, video, đề thi và bảng điểm dành cho sinh viên HCMUTE",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F4F9FD",
+  "theme_color": "#0284C7",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
